@@ -10,6 +10,7 @@ I will be posting my leetcode solution in this repo.
 | [2404-most-frequent-even-element](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/2404-most-frequent-even-element) |
 | [2465-number-of-distinct-averages](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/2465-number-of-distinct-averages) |
 | [2848-points-that-intersect-with-cars](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/2848-points-that-intersect-with-cars) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3866-first-unique-even-element](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/3866-first-unique-even-element) |
 ## Hash Table
@@ -45,6 +46,7 @@ I will be posting my leetcode solution in this repo.
 | ------- |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Binary Search
 |  |
 | ------- |
