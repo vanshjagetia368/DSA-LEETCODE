@@ -41,6 +41,7 @@ I will be posting my leetcode solution in this repo.
 | [1436-destination-city](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1436-destination-city) |
 | [1796-second-largest-digit-in-a-string](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## Counting
 |  |
 | ------- |
@@ -65,6 +66,7 @@ I will be posting my leetcode solution in this repo.
 |  |
 | ------- |
 | [2465-number-of-distinct-averages](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/2465-number-of-distinct-averages) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -73,4 +75,8 @@ I will be posting my leetcode solution in this repo.
 |  |
 | ------- |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+## Simulation
+|  |
+| ------- |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 <!---LeetCode Topics End-->
