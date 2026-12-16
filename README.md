@@ -6,6 +6,7 @@ I will be posting my leetcode solution in this repo.
 ## Array
 |  |
 | ------- |
+| [0804-unique-morse-code-words](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/0804-unique-morse-code-words) |
 | [1436-destination-city](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1436-destination-city) |
 | [2404-most-frequent-even-element](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/2404-most-frequent-even-element) |
 | [2465-number-of-distinct-averages](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/2465-number-of-distinct-averages) |
@@ -18,6 +19,7 @@ I will be posting my leetcode solution in this repo.
 ## Hash Table
 |  |
 | ------- |
+| [0804-unique-morse-code-words](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/0804-unique-morse-code-words) |
 | [1436-destination-city](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1436-destination-city) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1796-second-largest-digit-in-a-string](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
@@ -35,6 +37,7 @@ I will be posting my leetcode solution in this repo.
 ## String
 |  |
 | ------- |
+| [0804-unique-morse-code-words](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/0804-unique-morse-code-words) |
 | [1436-destination-city](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1436-destination-city) |
 | [1796-second-largest-digit-in-a-string](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/vanshjagetia368/DSA-LEETCODE/tree/master/1832-check-if-the-sentence-is-pangram) |
